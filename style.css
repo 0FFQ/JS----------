@@ -1,0 +1,143 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    min-width: 210px;
+
+    background-color: rgb(37, 37, 37);
+    color: white;
+}
+
+.notes {
+    width: 40rem;
+
+    margin: 3rem auto 0;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+    gap: 1rem;
+}
+
+.notes__title {
+    font-size: 2rem;
+}
+
+.notes__input {
+    width: 25rem;
+
+    padding: 1rem;
+
+    background-color: rgb(21, 21, 21);
+    color: white;
+
+    border: none;
+    border-radius: 1rem;
+}
+
+.notes__add {
+    width: 15rem;
+
+    padding: 1rem;
+
+    background-color: rgb(114, 114, 255);
+
+    border: none;
+    border-radius: 1rem;
+
+    font-size: 1rem;
+
+    cursor: pointer;
+}
+
+.notes__list {
+    width: 100%;
+
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+
+    align-items: center;
+}
+
+.notes__item {
+    width: 100%;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    gap: 1rem;
+
+    padding: 1rem 1.5rem;
+
+    background-color: rgb(21, 21, 21);
+
+    border-radius: 1rem;
+}
+
+.notes__item-title {
+    min-width: 0;
+
+    overflow-wrap: anywhere;
+}
+
+.notes__item-title--line-through {
+    text-decoration: line-through;
+}
+
+.notes__actions {
+    display: flex;
+
+    gap: 0.5rem;
+
+    flex-shrink: 0;
+}
+
+.note__icon {
+    width: 1.5rem;
+    height: 1.5rem;
+}
+
+.note__button {
+    display: flex;
+
+    padding: 0;
+
+    background-color: rgb(21, 21, 21);
+
+    border: none;
+    border-radius: 0.4rem;
+
+    cursor: pointer;
+}
+
+.note__button--success {
+    outline: 0.1rem solid rgb(11, 106, 0);
+}
+
+.note__icon--success {
+    filter: brightness(0) saturate(100%) invert(48%) sepia(96%)
+        saturate(2500%) hue-rotate(190deg) brightness(95%);
+}
+
+.note__icon--delete {
+    filter: brightness(0) saturate(100%) invert(42%) sepia(85%)
+        saturate(1800%) hue-rotate(345deg) brightness(100%);
+}
+
+@media (max-width: 40rem) {
+    .notes {
+        width: calc(100% - 2rem);
+    }
+
+    .notes__input,
+    .notes__add {
+        width: 100%;
+    }
+}
